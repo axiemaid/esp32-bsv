@@ -1,0 +1,10 @@
+build/
+.pio/
+*.o
+*.a
+*.elf
+*.bin
+*.map
+*.hex
+node_modules/
+.DS_Store
